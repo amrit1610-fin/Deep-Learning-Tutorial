@@ -1,0 +1,50 @@
+# Jupyter
+.ipynb_checkpoints
+*/.ipynb_checkpoints/
+
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+*.env
+
+# Models & weights
+*.h5
+*.hdf5
+*.pth
+*.pt
+*.pkl
+*.pickle
+*.joblib
+*.bin
+*.ckpt
+*.tflite
+saved_model.pb
+variables/
+model/
+models/
+checkpoints/
+
+# Datasets & large files
+data/
+dataset/
+datasets/
+*.csv
+*.tsv
+*.zip
+*.tar.gz
+*.gz
+*.rar
+*.7z
+
+# Embeddings
+glove*
+GoogleNews*
+*.vec
+*.bin
+
+# Logs
+wandb/
+mlflow/
+logs/
+*.log
